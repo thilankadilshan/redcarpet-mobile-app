@@ -177,7 +177,11 @@ export default function App() {
         style={styles.safeArea}
         edges={["top", "left", "right", "bottom"]}
       >
-        <StatusBar style="dark" backgroundColor="#ffffff" translucent={false} />
+        <StatusBar
+          style="light"
+          backgroundColor="#111111"
+          translucent={false}
+        />
 
         <View style={styles.container}>
           {/* THE REFRESH FIX: ScrollView wrapper */}
@@ -188,13 +192,13 @@ export default function App() {
                 refreshing={refreshing}
                 onRefresh={onRefresh}
                 enabled={allowRefresh}
-                colors={["#007AFF"]}
+                colors={["#D32F2F"]}
               />
             }
           >
             <WebView
               ref={webViewRef}
-              source={{ uri: "https://gradconnect.world/" }}
+              source={{ uri: "https://red-carpet.vip/" }}
               style={{ flex: 1 }}
               onLoadEnd={handleWebViewLoadEnd}
               onMessage={handleMessageFromWebsite}
@@ -230,13 +234,13 @@ export default function App() {
             >
               <View style={styles.logoContainer}>
                 <Text style={styles.logoText}>
-                  Grad<Text style={styles.logoHighlight}>Connect</Text>
+                  Red Carpet <Text style={styles.logoHighlight}>VIP</Text>
                 </Text>
-                <Text style={styles.subtitleText}>Connecting Futures</Text>
+                <Text style={styles.subtitleText}>Exclusive Access</Text>
               </View>
               <ActivityIndicator
                 size="large"
-                color="#007AFF"
+                color="#D32F2F"
                 style={styles.spinner}
               />
             </Animated.View>
@@ -250,38 +254,36 @@ export default function App() {
 const styles = StyleSheet.create({
   safeArea: {
     flex: 1,
-    backgroundColor: "#ffffff",
+    backgroundColor: "#111111", // Changed to dark
   },
   container: {
     flex: 1,
-    backgroundColor: "#ffffff",
+    backgroundColor: "#111111", // Changed to dark
   },
   splashOverlay: {
     ...StyleSheet.absoluteFillObject,
-    backgroundColor: "#ffffff",
+    backgroundColor: "#111111", // Changed to dark
     zIndex: 999,
     justifyContent: "center",
     alignItems: "center",
   },
-  logoContainer: {
-    alignItems: "center",
-    marginBottom: 30,
-  },
+  // ... keep your logoContainer the same ...
   logoText: {
-    fontSize: 36,
+    fontSize: 34,
     fontWeight: "800",
-    color: "#111111",
+    color: "#ffffff", // Changed to white
     letterSpacing: -0.5,
   },
   logoHighlight: {
-    color: "#007AFF",
+    color: "#D32F2F", // Keep the red!
   },
   subtitleText: {
     fontSize: 14,
-    color: "#666666",
+    color: "#888888", // Dimmed gray for the subtitle
     marginTop: 6,
     fontWeight: "500",
     letterSpacing: 0.5,
+    textTransform: "uppercase",
   },
   spinner: {
     marginTop: 20,

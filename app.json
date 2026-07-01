@@ -1,31 +1,31 @@
 {
   "expo": {
-    "name": "GradsConnect",
-    "slug": "gradconnect-mobile-app",
+    "name": "Red Carpet VIP",
+    "slug": "redcarpet-mobile-app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "splash": {
-      "image": "./assets/splash.png",
+      "image": "./assets/logo.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#111111"
     },
     "androidNavigationBar": {
       "barStyle": "dark-content",
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "bundleIdentifier": "com.gradconnect.app",
+      "bundleIdentifier": "com.sharper.redcarpetvip",
       "supportsTablet": true,
       "infoPlist": {
         "UIBackgroundModes": ["remote-notification"],
-        "NSCameraUsageDescription": "GradConnect needs camera access so you can take and upload photos directly to your profile.",
-        "NSMicrophoneUsageDescription": "GradConnect needs microphone access so you can securely record and send voice notes.",
-        "NSPhotoLibraryUsageDescription": "GradConnect needs access to your photo library so you can select and upload existing images."
+        "NSCameraUsageDescription": "Red Carpet VIP needs camera access for QR check-ins and profile updates.",
+        "NSMicrophoneUsageDescription": "Red Carpet VIP needs microphone access for secure voice features.",
+        "NSPhotoLibraryUsageDescription": "Red Carpet VIP needs access to your photo library to upload profile images."
       }
     },
     "android": {
-      "package": "com.gradconnect.app",
+      "package": "com.sharper.redcarpetvip",
       "googleServicesFile": "./google-services.json",
       "softwareKeyboardLayoutMode": "resize",
       "permissions": [
