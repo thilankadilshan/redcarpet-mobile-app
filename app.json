@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "GradsConnect",
+    "slug": "gradconnect-mobile-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "androidNavigationBar": {
+      "barStyle": "dark-content",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "bundleIdentifier": "com.gradconnect.app",
+      "supportsTablet": true,
+      "infoPlist": {
+        "UIBackgroundModes": ["remote-notification"],
+        "NSCameraUsageDescription": "GradConnect needs camera access so you can take and upload photos directly to your profile.",
+        "NSMicrophoneUsageDescription": "GradConnect needs microphone access so you can securely record and send voice notes.",
+        "NSPhotoLibraryUsageDescription": "GradConnect needs access to your photo library so you can select and upload existing images."
+      }
+    },
+    "android": {
+      "package": "com.gradconnect.app",
+      "googleServicesFile": "./google-services.json",
+      "softwareKeyboardLayoutMode": "resize",
+      "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO",
+        "MODIFY_AUDIO_SETTINGS",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icon.png",
+          "color": "#ffffff"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "e4791182-d8b2-40a3-a62c-d0f339d34fda"
+      }
+    },
+    "owner": "thilankadilshan"
+  }
+}
