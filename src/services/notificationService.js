@@ -56,7 +56,7 @@ export async function sendTokenToBackend(userId, pushToken, jwtToken) {
   try {
     console.log(`Sending live token to backend API for user: ${userId}...`);
 
-    const API_URL = "http://192.168.1.5:5000/api/notifications/token";
+    const API_URL = "https://red-carpet.vip/api/notifications/token";
     const headers = {
       "Content-Type": "application/json",
     };

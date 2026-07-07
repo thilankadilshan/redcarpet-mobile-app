@@ -198,7 +198,7 @@ export default function App() {
           >
             <WebView
               ref={webViewRef}
-              source={{ uri: "http://192.168.1.5:5173/" }}
+              source={{ uri: "https://red-carpet.vip/" }}
               style={{ flex: 1 }}
               onLoadEnd={handleWebViewLoadEnd}
               onMessage={handleMessageFromWebsite}
