@@ -18,7 +18,9 @@
       "bundleIdentifier": "com.sharper.redcarpetvip",
       "supportsTablet": true,
       "infoPlist": {
-        "UIBackgroundModes": ["remote-notification"],
+        "UIBackgroundModes": [
+          "remote-notification"
+        ],
         "NSCameraUsageDescription": "Red Carpet VIP needs camera access for QR check-ins and profile updates.",
         "NSMicrophoneUsageDescription": "Red Carpet VIP needs microphone access for secure voice features.",
         "NSPhotoLibraryUsageDescription": "Red Carpet VIP needs access to your photo library to upload profile images."
@@ -43,7 +45,8 @@
           "icon": "./assets/icon.png",
           "color": "#ffffff"
         }
-      ]
+      ],
+      "@react-native-google-signin/google-signin"
     ],
     "extra": {
       "eas": {
